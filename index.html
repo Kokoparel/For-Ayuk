@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ✨</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Cormorant+SC:wght@300;400;500&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+<canvas id="sparkle-burst" class="sparkle-burst"></canvas>
+
+<!-- ═══ SCENE ═══ -->
+<div id="scene">
+  <p class="scene-label">✦ &nbsp; A birthday letter for you.. &nbsp; ✦</p>
+
+  <div class="env-outer">
+    <div class="env-scale">
+      <div id="envelope" class="close">
+
+        <div class="front flap"></div>
+        <div class="front pocket"></div>
+        <div class="wax-seal"></div>
+        <div class="env-stamp">🎂</div>
+
+        <div class="env-lines">
+          <span style="width:260px"></span>
+          <span style="width:220px"></span>
+          <span style="width:180px"></span>
+        </div>
+
+        <div class="letter">
+          <div class="letter-inner">
+            <p class="lp-sub">a note from the heart</p>
+            <p class="lp-main">Selamat Ulang Tahun Ayukku Tersayang &nbsp;♡</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <p class="click-hint" id="clickHint">✦ &nbsp; Klik untuk membuka &nbsp; ✦</p>
+  </div>
+</div>
+
+<!-- ═══ BIRTHDAY CARD ═══ -->
+<div id="card">
+
+  <header class="header" id="cardHeader">
+    <p class="sub">✦ &nbsp; A Message For You &nbsp; ✦</p>
+    <h1>Selamat Ulang Tahun<br>Ayukku Tersayang</h1>
+    <div class="dv">
+      <span class="dl"></span>
+      <span class="dg">✦ &nbsp; 🎂 &nbsp; ✦</span>
+      <span class="dl r"></span>
+    </div>
+  </header>
+
+  <!-- Candles top deco -->
+  <div class="fc">
+    <div class="candle"><div class="flame"></div><div class="wick"></div><div class="cb"></div></div>
+    <div class="candle"><div class="flame"></div><div class="wick"></div><div class="cb"></div></div>
+    <div class="candle"><div class="flame"></div><div class="wick"></div><div class="cb"></div></div>
+    <div class="candle"><div class="flame"></div><div class="wick"></div><div class="cb"></div></div>
+    <div class="candle"><div class="flame"></div><div class="wick"></div><div class="cb"></div></div>
+  </div>
+
+  <div class="cw">
+    <div class="parchment-wrap">
+      <div class="corner-br"></div>
+      <div class="corner-bl"></div>
+      <div class="parchment" id="parchment">
+        <p>First of all selamat udah survive sejauh ini km hebat sih, semoga panjang umurnya, sehat sehat yaa jangan keseringan makan minum manis muluu, liat aku aja dah manis kok.</p>
+        <p>Makasihh udah nganggep aku sebagai adek km walau kadang aku ngeselin (lebih ngeselin km), suka ngambekan, ganteng, lucu, imut, pinter BUT, IM VERY VERY GRATEFUL TO HAVE SUCH AN AYUK LIKE YOUU and I hope you feel the same about me too.</p>
+        <p>Semoga kedepannya hubungan kita ga berubahh tetep masih geser sana geser sini sama kek skrg TAPII, somehow, semisal kedepannya kamu ngerasa risihh atau semacamnya sebab kelakuan aku PLLSS LET ME KNOW, making you uncomfortable is the last thing I want to do.</p>
+        <p>Terakhir semoga diumur yang gatau keberapa ini kamu dah tua njir dipermudahkan nanti segala kesusahannyaa terkhususnya skripsii nantii semoga lancarr sampe luluss gaada revisii, If things ever go rough, don't be shy to rely on me. I'll help you as much as I can and support whatever your future choices are.</p>
+        <p>Tetep jadi ayuk aku yg terbaik yh kedepannya, lop u ♡</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ INTERACTIVE CAKE ═══ -->
+  <div class="cake-section" id="cakeSection">
+
+    <div class="cake-section-divider">
+      <div class="orn-line"></div>
+      <span>✦ &nbsp; make a wish &nbsp; ✦</span>
+      <div class="orn-line"></div>
+    </div>
+
+    <div class="interactive-cake-wrap">
+
+      <!-- Candles on cake -->
+      <div class="cake-candles-row" id="cakeCandles">
+        <div class="ic-candle" data-index="0">
+          <div class="ic-flame-wrap">
+            <div class="ic-smoke">
+              <div class="ic-smoke-puff"></div>
+              <div class="ic-smoke-puff"></div>
+              <div class="ic-smoke-puff"></div>
+            </div>
+            <div class="ic-flame"></div>
+          </div>
+          <div class="ic-wick"></div>
+          <div class="ic-body"></div>
+        </div>
+        <div class="ic-candle" data-index="1">
+          <div class="ic-flame-wrap">
+            <div class="ic-smoke">
+              <div class="ic-smoke-puff"></div>
+              <div class="ic-smoke-puff"></div>
+              <div class="ic-smoke-puff"></div>
+            </div>
+            <div class="ic-flame"></div>
+          </div>
+          <div class="ic-wick"></div>
+          <div class="ic-body"></div>
+        </div>
+        <div class="ic-candle" data-index="2">
+          <div class="ic-flame-wrap">
+            <div class="ic-smoke">
+              <div class="ic-smoke-puff"></div>
+              <div class="ic-smoke-puff"></div>
+              <div class="ic-smoke-puff"></div>
+            </div>
+            <div class="ic-flame"></div>
+          </div>
+          <div class="ic-wick"></div>
+          <div class="ic-body"></div>
+        </div>
+        <div class="ic-candle" data-index="3">
+          <div class="ic-flame-wrap">
+            <div class="ic-smoke">
+              <div class="ic-smoke-puff"></div>
+              <div class="ic-smoke-puff"></div>
+              <div class="ic-smoke-puff"></div>
+            </div>
+            <div class="ic-flame"></div>
+          </div>
+          <div class="ic-wick"></div>
+          <div class="ic-body"></div>
+        </div>
+        <div class="ic-candle" data-index="4">
+          <div class="ic-flame-wrap">
+            <div class="ic-smoke">
+              <div class="ic-smoke-puff"></div>
+              <div class="ic-smoke-puff"></div>
+              <div class="ic-smoke-puff"></div>
+            </div>
+            <div class="ic-flame"></div>
+          </div>
+          <div class="ic-wick"></div>
+          <div class="ic-body"></div>
+        </div>
+      </div>
+
+      <!-- Cake body -->
+      <div class="cake-body">
+        <div class="cake-tier-top"></div>
+        <div class="cake-tier-bottom"></div>
+      </div>
+      <div class="cake-plate"></div>
+
+    </div>
+
+    <!-- Blow button -->
+    <div class="blow-section">
+      <p class="blow-status" id="blowStatus">Tutup mata, buat permintaan, lalu tiup lilinnya &nbsp;✨</p>
+
+      <button class="blow-btn" id="blowBtn">
+        &nbsp;💨 &nbsp; Tiup Lilin &nbsp;
+      </button>
+
+      <!-- After all blown -->
+      <div class="blown-message" id="blownMessage">
+        <p class="blown-title">Semoga keinginanmu terkabul &nbsp;♡</p>
+        <p class="blown-stars">✦ &nbsp; ✦ &nbsp; ✦</p>
+      </div>
+
+      <!-- Wish input -->
+      <div class="wish-wrap" id="wishWrap">
+        <p class="wish-label">✦ &nbsp; Tulis keinginanmu &nbsp; ✦</p>
+        <input
+          class="wish-input"
+          id="wishInput"
+          type="text"
+          placeholder="Apa keinginanmu hari ini...?"
+          maxlength="120"
+        />
+        <button class="wish-submit" id="wishSubmit">Simpan Keinginan</button>
+      </div>
+
+      <div class="wish-shown" id="wishShown">
+        <p id="wishText"></p>
+      </div>
+
+    </div>
+  </div>
+
+
+  <div class="bottom-ornament" id="bottomOrn">
+    <div class="orn-line"></div>
+    <span class="orn-diamond">✦</span>
+    <div class="orn-line"></div>
+  </div>
+
+  <footer class="footer">
+    <p>✦ &nbsp; Happy Birthday &nbsp; ✦</p>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
