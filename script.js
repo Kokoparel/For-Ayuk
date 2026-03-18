@@ -295,15 +295,29 @@ function playBlowSound() {
     }
   });
 
-  wishSubmit.addEventListener('click', () => {
-    const val = wishInput.value.trim();
-    if (!val) return;
-    wishText.textContent = val;
-    wishWrap.style.display = 'none';
-    wishShown.classList.add('show');
-  });
+const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzdG9wIwwfJt-sn9QEIvFQ4I2JUSsGOl2xZC1WWmg0tVHOazq85LrNDOvseOxje39asmg/exec';
 
-  wishInput.addEventListener('keydown', e => {
-    if (e.key === 'Enter') wishSubmit.click();
+wishSubmit.addEventListener('click', () => {
+  const val = wishInput.value.trim();
+  if (!val) return;
+
+
+  wishText.textContent = val;
+  wishWrap.style.display = 'none';
+  wishShown.classList.add('show');
+
+ 
+  fetch(APPS_SCRIPT_URL, {
+    method: 'POST',
+    mode: 'no-cors', // wajib untuk Apps Script
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ wish: val })
+  }).catch(() => {
+    console.warn('Gagal menyimpan wish ke server.');
   });
+});
+
+wishInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter') wishSubmit.click();
+});
 })();
